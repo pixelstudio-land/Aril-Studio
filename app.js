@@ -3,9 +3,9 @@
 
   /**
    * Configuração centralizada de agendamento.
-   * Para trocar para o número definitivo da Cibele após aprovação, altere apenas WHATSAPP_NUMBER.
+   * Número oficial da Cibele Lima (Arilê Studio - Ponta Negra, Natal/RN).
    */
-  const WHATSAPP_NUMBER = '5511913393797';
+  const WHATSAPP_NUMBER = '5584986258238';
 
   const WHATSAPP_MESSAGES = {
     hero: 'Olá, Cibele! Vim pela landing page da Arilê Studio e gostaria de consultar horários disponíveis.',
